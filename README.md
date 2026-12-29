@@ -18,6 +18,7 @@ Au démarrage, OptiPC regarde s'il existe une nouvelle version. Si c'est le cas,
 
 - Rien n'est modifié sans votre accord, et les réglages s'annulent dans la page Historique.
 - OptiPC ne promet pas de gain de FPS : il mesure avant et après.
-- Il ne touche pas à l'antivirus, au pare-feu ni à Windows Update.
+- Il ne touche ni à l'antivirus ni au pare-feu.
+- Il ne coupe jamais les mises à jour de Windows. Il peut seulement les mettre en pause, si vous le demandez.
 
 Les composants inclus et leurs licences sont dans [LICENCES.txt](LICENCES.txt).
